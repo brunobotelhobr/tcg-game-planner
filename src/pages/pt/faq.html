@@ -1,0 +1,221 @@
+<!--
+title: Perguntas frequentes
+description: Respostas sobre o TCG Game Planner: fontes de preços e regras, coleção, decks e reservas, torneios, backups, privacidade e solução de problemas.
+path: faq/
+nav: faq
+-->
+<div class="wrap prose">
+  <header class="page-head">
+    <span class="eyebrow">FAQ</span>
+    <h1>Perguntas frequentes</h1>
+    <p class="lead">Respostas diretas, com links para o <a href="{{lang_root}}help/">guia do usuário</a> quando quiser mais detalhes. Não encontrou sua dúvida? <a href="{{lang_root}}support/">Fale conosco</a>.</p>
+  </header>
+
+  <section class="faq-group" id="about">
+    <h2>Sobre o aplicativo</h2>
+    <details id="free"><summary>É gratuito mesmo?</summary><div>
+      <p>Sim. Sem custo de download, sem anúncios, sem compras no app, sem assinatura e sem necessidade de criar conta.</p>
+    </div></details>
+    <details id="open-source"><summary>É código aberto (open source)?</summary><div>
+      <p>Não. O aplicativo é gratuito, mas seu código-fonte não é público. O <a href="{{repo}}">repositório no GitHub</a> hospeda apenas este site e a central de chamados (Issues).</p>
+    </div></details>
+    <details id="devices"><summary>Em quais aparelhos ele funciona?</summary><div>
+      <p>iPhone e iPad com iOS ou iPadOS 17 ou superior, e Mac com macOS 14 Sonoma ou superior. Um único download na App Store contempla os três.</p>
+    </div></details>
+    <details id="android"><summary>Existe versão para Android, Windows ou web?</summary><div>
+      <p>Ainda não. Versões para Android e Windows estão no <a href="{{lang_root}}backlog/">backlog</a>, ainda sem data prevista. Não há planos para uma versão web.</p>
+    </div></details>
+    <details id="games"><summary>Ele suporta outros card games além de Magic: The Gathering?</summary><div>
+      <p>Não. A busca de cartas, preços e regras vem do Scryfall, que cobre exclusivamente Magic: The Gathering.</p>
+    </div></details>
+    <details id="official"><summary>Este é um aplicativo oficial da Wizards of the Coast?</summary><div>
+      <p>Não. Trata-se de Conteúdo de Fã não oficial, não aprovado nem endossado pela Wizards of the Coast, e sem afiliação com o Scryfall.</p>
+    </div></details>
+    <details id="offline"><summary>Preciso estar conectado à internet para usar?</summary><div>
+      <p>Apenas para buscar cartas que o aplicativo ainda não conhece, baixar imagens e atualizar preços e banlists. Tudo o que você já cadastrou funciona completamente offline.</p>
+    </div></details>
+  </section>
+
+  <section class="faq-group" id="start">
+    <h2>Primeiros passos</h2>
+    <details id="sample"><summary>O que são os dados que já vêm no aplicativo?</summary><div>
+      <p>São dados de exemplo para que todas as telas tenham conteúdo logo ao abrir: alguns formatos e arquétipos, um deck com planos de sideboard, um torneio e uma pequena coleção. Você pode editá-los ou apagá-los à vontade.</p>
+    </div></details>
+    <details id="import"><summary>Posso importar meus decks ou coleção de outro app ou site?</summary><div>
+      <p>Decks, sim: dentro de um deck, use <strong>Importar Lista</strong> para colar uma lista com uma carta por linha, como <code>4 Lightning Bolt</code>. Para a coleção, você pode adicionar as cartas diretamente no app ou restaurar um backup vindo de outro dispositivo seu.</p>
+    </div></details>
+    <details id="portuguese"><summary>Posso buscar cartas pelo nome em português?</summary><div>
+      <p>Sim. A carta é localizada normalmente e salva com seu nome oficial em inglês para manter a consistência entre decks e edições.</p>
+    </div></details>
+    <details id="language"><summary>Como mudo o idioma do aplicativo?</summary><div>
+      <p>Vá em Configurações › Idioma: Sistema, English ou Português (Brasil).</p>
+    </div></details>
+    <details id="settings"><summary>Onde ficam as Configurações no iPhone?</summary><div>
+      <p>Toque na sua foto de perfil (ou nas suas iniciais) no canto superior esquerdo de qualquer aba.</p>
+    </div></details>
+  </section>
+
+  <section class="faq-group" id="data">
+    <h2>Dados de cartas e preços</h2>
+    <details id="data-source"><summary>De onde vêm os dados das cartas?</summary><div>
+      <p>Do <a href="https://scryfall.com">Scryfall</a>: nomes, custos de mana, tipos e textos, edições, imagens, regras (rulings) e validade em formatos. O Scryfall não é afiliado ao aplicativo.</p>
+    </div></details>
+    <details id="prices"><summary>De onde vêm os preços e em qual moeda estão?</summary><div>
+      <p>Vêm do Scryfall, em dólares americanos (USD). Os preços em dólar do Scryfall são preços de mercado do TCGplayer (loja dos EUA), portanto refletem o mercado norte-americano. Os botões de lojas em cada carta (LigaMagic, CardTrader, Card Kingdom, Star City Games) permitem consultar os preços praticados em cada loja; escolha quais lojas exibir em Configurações › Lojas de Cartas.</p>
+    </div></details>
+    <details id="price-updates"><summary>Com que frequência os preços são atualizados?</summary><div>
+      <p>O Scryfall atualiza seus preços cerca de uma vez por dia. O aplicativo baixa os novos valores quando você toca em Atualizar e automaticamente uma vez por dia ao abrir o app.</p>
+    </div></details>
+    <details id="approximate"><summary>O que significa "~$" antes de um preço?</summary><div>
+      <p>Significa que é um valor aproximado. Quando não há preço disponível para aquele acabamento exato (comum em algumas foils ou impressões especiais), o aplicativo exibe o preço mais próximo que encontrou.</p>
+    </div></details>
+    <details id="no-price"><summary>Por que uma carta aparece sem preço?</summary><div>
+      <p>Porque o Scryfall não possui preço em dólar para aquela edição específica — algo comum em edições antigas em idiomas estrangeiros, promos e alguns produtos especiais. Ela conta como zero nos totais.</p>
+    </div></details>
+    <details id="rulings"><summary>De onde vêm as regras (rulings) das cartas?</summary><div>
+      <p>Do Scryfall, que publica as decisões oficiais de regras da Wizards of the Coast junto com notas complementares do catálogo.</p>
+    </div></details>
+    <details id="banlists"><summary>Como as banlists e a validade nos formatos são mantidas em dia?</summary><div>
+      <p>Cada execução do Atualizar lê as informações mais recentes do Scryfall. Se uma carta acabou de ser banida ou desbanida, basta rodar o Atualizar.</p>
+    </div></details>
+    <details id="images"><summary>De onde vêm as imagens das cartas? Por que algumas não aparecem?</summary><div>
+      <p>Vêm do Scryfall. As imagens são baixadas na primeira vez em que são exibidas e durante o Atualizar, ficando salvas no aparelho para uso offline. Se uma imagem estiver faltando, provavelmente o aparelho estava sem conexão; toque em Atualizar para baixar o que falta.</p>
+    </div></details>
+    <details id="tiers"><summary>De onde vêm os tiers do metagame?</summary><div>
+      <p>Os tiers que acompanham o aplicativo são apenas um ponto de partida, não uma alimentação automática em tempo real. Você pode criar, editar e reordenar formatos, arquétipos e tiers livremente.</p>
+    </div></details>
+  </section>
+
+  <section class="faq-group" id="collection">
+    <h2>Coleção</h2>
+    <details id="lists"><summary>Qual a diferença entre Coleção, A Caminho, Desejadas e Arquivo?</summary><div>
+      <ul>
+        <li><strong>Coleção</strong>: cópias que você tem em mãos e proxies.</li>
+        <li><strong>A Caminho</strong>: cópias compradas que ainda estão em trânsito.</li>
+        <li><strong>Desejadas</strong>: cópias que você quer adquirir, somadas às cópias que faltam para seus decks.</li>
+        <li><strong>Arquivo</strong>: cópias que você possui, mas guarda fora de uso. Os decks nunca reservam cópias do arquivo.</li>
+      </ul>
+    </div></details>
+    <details id="proxy"><summary>Como funcionam os proxies?</summary><div>
+      <p>Um proxy preenche a vaga de uma carta no deck quando você não tem uma cópia real livre, permitindo completar o deck enquanto procura a carta. O aplicativo contabiliza proxies separadamente das cópias reais (e, se desejar, você pode ativar a opção "Sempre Contar Proxy como Desejada" nas Configurações).</p>
+    </div></details>
+    <details id="stacks"><summary>Por que a mesma carta aparece em várias linhas?</summary><div>
+      <p>Porque cada combinação de edição, acabamento, estado de conservação e idioma forma uma linha separada. Quatro cópias de Revised e quatro de Quarta Edição são itens físicos diferentes, com valores diferentes.</p>
+    </div></details>
+    <details id="value"><summary>Como é calculado o valor total da coleção?</summary><div>
+      <p>O resumo soma os itens da lista em dólares americanos (USD), usando o preço da edição e do acabamento de cada linha.</p>
+    </div></details>
+    <details id="extras"><summary>Posso registrar cartas foil, assinadas, alteradas ou graduadas?</summary><div>
+      <p>Sim para foil ou normal, estado (M, NM, SP, MP, HP, D), idioma, assinada e alterada (inclusive com foto própria da carta). Cartas graduadas em cápsulas (PSA, BGS, CGC) não têm campo específico.</p>
+    </div></details>
+    <details id="export"><summary>Como exporto minha coleção?</summary><div>
+      <p>Use o botão de compartilhar no cartão de resumo de qualquer lista: <strong>Copiar Lista</strong> ou <strong>Compartilhar Lista</strong> gera texto simples como <code>4x Lightning Bolt (LEA)</code>, e <strong>Exportar CSV</strong> gera uma planilha completa com todos os campos. Ambos respeitam a busca e os filtros ativos.</p>
+    </div></details>
+  </section>
+
+  <section class="faq-group" id="decks">
+    <h2>Decks e sideboards</h2>
+    <details id="missing"><summary>O que significa "faltando" em um deck?</summary><div>
+      <p>Significa que o deck pede mais cópias do que você tem livres e alocadas para ele. Cópias reservadas por outro deck não contam como livres.</p>
+    </div></details>
+    <details id="reserved"><summary>O que significam "Em Decks" e as reservas?</summary><div>
+      <p>Cada deck reserva cópias específicas da sua coleção para que dois decks nunca contem com a mesma carta física ao mesmo tempo. Arquive ou exclua um deck para liberar as cópias que ele segura.</p>
+    </div></details>
+    <details id="share-copy"><summary>Dois decks podem compartilhar a mesma cópia?</summary><div>
+      <p>Não, e isso é proposital: o aplicativo mostra exatamente quais cópias estão presas em cada deck para você saber o que precisaria trocar de sleeve antes de um torneio. Se não quiser mover as cartas, adicione proxies.</p>
+    </div></details>
+    <details id="maybeboard"><summary>O maybeboard conta no deck?</summary><div>
+      <p>Cartas no maybeboard podem reservar cópias se você quiser, mas nunca contam para a quantidade de cartas, valor financeiro ou status de completude do deck.</p>
+    </div></details>
+    <details id="plans"><summary>Como planejo meu sideboard?</summary><div>
+      <p>Abra o deck e toque em Planos de Sideboard. Escolha um arquétipo e defina o que entra e o que sai no play e no draw. A Matriz de Sideboard mostra todos os planos juntos. <a href="{{lang_root}}help/#sideboard">Veja mais no guia</a>.</p>
+    </div></details>
+    <details id="print-guide"><summary>Posso imprimir ou compartilhar meu guia de sideboard?</summary><div>
+      <p>Sim: você pode gerar um guia em PDF na tela de planos e exportar uma planilha (<code>.xlsx</code>) na tela da matriz.</p>
+    </div></details>
+    <details id="deck-history"><summary>Posso voltar para uma versão anterior de um deck?</summary><div>
+      <p>Sim, caso tenha salvo um snapshot dele: use a opção Snapshots no menu do deck.</p>
+    </div></details>
+  </section>
+
+  <section class="faq-group" id="events">
+    <h2>Torneios e análises</h2>
+    <details id="placement"><summary>Por que meu relatório mostra "Maior Sequência de Vitórias" em vez da minha colocação?</summary><div>
+      <p>Preencha tanto o número de <strong>Jogadores</strong> quanto a <strong>Colocação Final</strong> ao editar o torneio. Assim o relatório passará a exibir sua classificação, como "5º de 18".</p>
+    </div></details>
+    <details id="by-opponent"><summary>Por que um oponente não aparece em Análises › Por Oponente?</summary><div>
+      <p>Apenas rodadas em que o nome do oponente foi preenchido entram nessa estatística. Basta editar a rodada e adicionar o nome.</p>
+    </div></details>
+    <details id="byes"><summary>Como os byes são contabilizados?</summary><div>
+      <p>Um bye é registrado como vitória por 2–0 e entra na pontuação e na taxa de vitória geral do torneio, mas fica de fora das estatísticas por matchup e por oponente, já que não houve adversário.</p>
+    </div></details>
+    <details id="report"><summary>Posso compartilhar um relatório do torneio?</summary><div>
+      <p>Sim, tanto como imagens na proporção de tela do celular (perfeitas para WhatsApp e Instagram) quanto em PDF, escolhendo quais seções deseja exibir.</p>
+    </div></details>
+    <details id="dictation"><summary>O ditado de voz envia meu áudio para algum lugar?</summary><div>
+      <p>Não. O reconhecimento de fala é processado diretamente no seu próprio dispositivo.</p>
+    </div></details>
+  </section>
+
+  <section class="faq-group" id="backups">
+    <h2>Backups e aparelhos</h2>
+    <details id="where"><summary>Onde meus dados ficam salvos?</summary><div>
+      <p>No seu próprio dispositivo, no banco de dados local do aplicativo. Não existe servidor externo; nada sai do seu aparelho a menos que você exporte ou configure uma pasta de backup em nuvem.</p>
+    </div></details>
+    <details id="sync"><summary>Ele sincroniza automaticamente entre meu iPhone, iPad e Mac?</summary><div>
+      <p>Não em tempo real. Cada dispositivo salva um backup diário em uma pasta. Se você escolher a mesma pasta do iCloud Drive em todos os seus aparelhos, o aplicativo avisará quando encontrar um backup mais recente feito em outro dispositivo e oferecerá restaurá-lo, substituindo os dados locais.</p>
+    </div></details>
+    <details id="iphone-local"><summary>Por que aparece "Apenas pasta local" nas Configurações do meu iPhone?</summary><div>
+      <p>Enquanto você não seleciona uma pasta externa, os backups do iPhone ficam guardados apenas dentro do próprio aplicativo e serão perdidos se o aparelho for perdido ou formatado. Escolha uma pasta do iCloud Drive em Configurações › Backups › Destino.</p>
+    </div></details>
+    <details id="new-phone"><summary>Como transfiro tudo para um celular novo?</summary><div>
+      <ol>
+        <li>No aparelho antigo: vá em Configurações › Backups › <strong>Exportar Backup</strong> (ou confirme que há um backup atualizado na sua pasta do iCloud Drive).</li>
+        <li>No aparelho novo: instale o aplicativo, vá em Configurações › Backups › <strong>Importar Backup</strong> e selecione o arquivo.</li>
+        <li>Toque em Atualizar para baixar novamente os dados e imagens das cartas.</li>
+      </ol>
+    </div></details>
+    <details id="contents"><summary>O que está incluído em um backup?</summary><div>
+      <p>Decks, coleção, torneios, formatos e arquétipos, planos de sideboard, snapshots, contador de vida, seu perfil e as fotos anexadas às cartas. Não inclui o cache de imagens e dados do Scryfall (que o botão Atualizar baixa de novo) nem preferências locais como o idioma.</p>
+    </div></details>
+    <details id="undo"><summary>Apaguei algo sem querer. Consigo recuperar?</summary><div>
+      <p>Você pode restaurar um backup anterior à exclusão em Configurações › Backups. Lembre-se de que restaurar um backup substitui todos os dados atuais pelos daquele backup. Se o problema foi apenas em um deck específico, restaurar um snapshot daquele deck pode resolver sem afetar o restante.</p>
+    </div></details>
+    <details id="delete-all"><summary>Como apago todos os meus dados?</summary><div>
+      <p>No iPhone e no iPad, basta desinstalar o aplicativo. No Mac, apague o aplicativo e a pasta <code>~/Library/Application Support/TCGGamePlanner</code>. Depois, apague também os arquivos da sua pasta de backups.</p>
+    </div></details>
+  </section>
+
+  <section class="faq-group" id="privacy">
+    <h2>Privacidade</h2>
+    <details id="collect"><summary>Vocês coletam algum dado?</summary><div>
+      <p>Não. Sem telemetria, sem anúncios, sem rastreamento e sem conta. Leia a <a href="{{lang_root}}privacy/">Política de Privacidade</a>.</p>
+    </div></details>
+    <details id="permissions"><summary>Por que o app pede permissão de câmera, fotos, microfone ou reconhecimento de fala?</summary><div>
+      <p>A câmera e as fotos servem para fotografar cartas alteradas/assinadas ou definir sua foto de perfil. O microfone e o reconhecimento de fala servem para ditar anotações de torneio, processadas no próprio aparelho. Cada permissão só é solicitada quando você usa o recurso correspondente, e é totalmente opcional.</p>
+    </div></details>
+    <details id="network"><summary>Por que o aplicativo se conecta à internet?</summary><div>
+      <p>Apenas para buscar dados, imagens e preços de cartas no Scryfall e para abrir as páginas das lojas quando você toca nelas.</p>
+    </div></details>
+  </section>
+
+  <section class="faq-group" id="trouble">
+    <h2>Solução de problemas</h2>
+    <details id="blank-card"><summary>Uma carta aparece sem edição, custo de mana ou imagem.</summary><div>
+      <p>Toque no botão Atualizar. Abrir a carta ou o deck em que ela está também busca os dados faltantes.</p>
+    </div></details>
+    <details id="update-failed"><summary>A atualização falhou.</summary><div>
+      <p>Verifique sua conexão e tente novamente em alguns instantes; o Scryfall pode estar ocupado. Se o erro persistir, <a href="{{lang_root}}support/">abra um chamado</a> informando a mensagem exibida.</p>
+    </div></details>
+    <details id="backup-missing"><summary>Meu backup não aparece no outro aparelho.</summary><div>
+      <p>Verifique se ambos os aparelhos apontam para a mesma pasta no iCloud Drive e se o arquivo já terminou de sincronizar no app Arquivos (iOS) ou no Finder (Mac).</p>
+    </div></details>
+    <details id="version"><summary>Onde vejo a versão do aplicativo?</summary><div>
+      <p>Em Configurações › Sobre, onde também ficam os links para este site.</p>
+    </div></details>
+    <details id="report-bug"><summary>Como relato um bug ou peço uma funcionalidade?</summary><div>
+      <p>Abra um chamado no GitHub através da página de <a href="{{lang_root}}support/">Suporte</a>.</p>
+    </div></details>
+  </section>
+</div>
+

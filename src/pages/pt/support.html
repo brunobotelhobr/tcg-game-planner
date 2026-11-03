@@ -1,0 +1,67 @@
+<!--
+title: Suporte
+description: Receba ajuda com o TCG Game Planner: consulte o FAQ e abra um chamado no GitHub para relatar bugs, sugerir recursos, tirar dúvidas ou informar dados incorretos de cartas.
+path: support/
+nav: support
+-->
+<div class="wrap">
+  <header class="page-head prose">
+    <span class="eyebrow">Suporte</span>
+    <h1>Precisa de ajuda?</h1>
+    <p class="lead">A maioria das respostas já está nas <a href="{{lang_root}}faq/">perguntas frequentes</a> e no <a href="{{lang_root}}help/">guia do usuário</a>. Se não encontrar o que procura, abra um chamado no GitHub.</p>
+  </header>
+
+  <section>
+    <div class="grid quad">
+      <article class="card option">
+        <div class="icon-tile t-coral">{{icon:bug}}</div>
+        <h3>Relatar um bug</h3>
+        <p>Algo não funciona, aparece errado ou causou perda de dados.</p>
+        <a class="btn primary" href="{{issues}}?template=bug_report.yml">Relatar bug</a>
+      </article>
+      <article class="card option">
+        <div class="icon-tile t-gold">{{icon:bulb}}</div>
+        <h3>Sugerir um recurso</h3>
+        <p>Uma ideia que deixaria o aplicativo ainda melhor para você.</p>
+        <a class="btn" href="{{issues}}?template=feature_request.yml">Sugerir recurso</a>
+      </article>
+      <article class="card option">
+        <div class="icon-tile t-violet">{{icon:question}}</div>
+        <h3>Tirar uma dúvida</h3>
+        <p>Como algo funciona, quando o guia não explicar.</p>
+        <a class="btn" href="{{issues}}?template=question.yml">Fazer pergunta</a>
+      </article>
+      <article class="card option">
+        <div class="icon-tile t-cyan">{{icon:database}}</div>
+        <h3>Dados de carta incorretos</h3>
+        <p>Um preço, edição, imagem, texto ou validade que parece errado.</p>
+        <a class="btn" href="{{issues}}?template=data_problem.yml">Relatar dados</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="prose">
+    <div class="callout warn">
+      <strong>Os chamados são públicos.</strong>
+      <p>Qualquer pessoa pode ler o que você publicar. Não inclua seu endereço de e-mail, seus arquivos de backup, chaves de API ou credenciais. Capturas de tela são bem-vindas; recorte qualquer informação pessoal antes de enviar.</p>
+    </div>
+
+    <h2>O que incluir</h2>
+    <ul>
+      <li>Seu aparelho (por exemplo, iPhone 15, iPad Air, MacBook Air M2) e a versão do iOS, iPadOS ou macOS.</li>
+      <li>A versão do aplicativo, em Configurações › Sobre.</li>
+      <li>O que você fez, passo a passo; o que esperava que acontecesse; e o que aconteceu de fato.</li>
+      <li>Uma captura ou gravação de tela, se ajudar a mostrar o problema.</li>
+    </ul>
+
+    <h2>Você precisará de uma conta no GitHub</h2>
+    <p>Os chamados ficam no <a href="{{repo}}/issues">GitHub Issues</a>. Para abrir um chamado é necessário ter uma conta gratuita no GitHub. Para ler os chamados existentes não é preciso conta, então vale pesquisar antes: sua dúvida já pode ter sido respondida.</p>
+
+    <h2>O que esperar</h2>
+    <p>O TCG Game Planner é um aplicativo gratuito feito por uma única pessoa. As respostas são dadas na medida do possível. Bugs que causam perda de dados têm prioridade máxima, seguidos de bugs que bloqueiam funcionalidades e, depois, os demais itens. Quando uma correção é lançada, o chamado informa em qual versão ela entrou, e as <a href="{{lang_root}}releases/">notas de lançamento</a> registram a mudança.</p>
+
+    <h2>Problemas de segurança</h2>
+    <p>Por favor, não relate falhas de segurança em um chamado público. Use a opção <a href="{{repo}}/security/advisories/new">Report a vulnerability</a> no repositório, visível apenas para o desenvolvedor.</p>
+  </section>
+</div>
+

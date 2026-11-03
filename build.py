@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Builds the website into docs/, which GitHub Pages serves.
 
-Every file in src/pages/ is a page fragment that starts with a metadata comment:
+Every file in src/pages/ (English) and src/pages/pt/ (Portuguese) is a page fragment
+that starts with a metadata comment:
 
     <!--
     title: Help
@@ -12,11 +13,12 @@ Every file in src/pages/ is a page fragment that starts with a metadata comment:
 
 and is wrapped in src/layout.html. In both, these placeholders are replaced:
 
-    {{root}}       relative path back to the site root ("" or "../"), so links work under any base path
-    {{repo}}       the public GitHub repository
-    {{issues}}     its "new issue" URL (append ?template=… for a form)
-    {{store}}      the App Store label: "Coming soon" until APP_STORE_URL is set
-    {{icon:name}}  an inline SVG icon from ICONS
+    {{root}}        relative path back to the site root ("" or "../"), so assets work under any base path
+    {{lang_root}}   relative path back to the current language root
+    {{repo}}        the public GitHub repository
+    {{issues}}      its "new issue" URL (append ?template=… for a form)
+    {{store}}       the App Store label: "Coming soon" until APP_STORE_URL is set
+    {{icon:name}}   an inline SVG icon from ICONS
     {{css_version}} a hash of site.css, so a changed stylesheet is never served from cache
 
 Standard library only. Run:  python3 build.py
@@ -39,13 +41,68 @@ ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 OUT = ROOT / "docs"
 
-NAV = [
-    ("Features", "features", "#features"),
-    ("Help", "help", "help/"),
-    ("FAQ", "faq", "faq/"),
-    ("Backlog", "backlog", "backlog/"),
-    ("Support", "support", "support/"),
-]
+LANGS = {
+    "en": {
+        "html_lang": "en",
+        "prefix": "",
+        "nav_aria": "Main",
+        "skip_label": "Skip to content",
+        "nav": [
+            ("Features", "features", "#features"),
+            ("Help", "help", "help/"),
+            ("FAQ", "faq", "faq/"),
+            ("Backlog", "backlog", "backlog/"),
+            ("Support", "support", "support/"),
+        ],
+        "store_download_top": "Download on the",
+        "store_soon_top": "Coming soon to the",
+        "footer_blurb": "Decks, sideboard plans, tournaments and your collection, for Magic: The Gathering players. Free on iPhone, iPad and Mac.",
+        "footer_product": "Product",
+        "footer_features": "Features",
+        "footer_releases": "Release notes",
+        "footer_backlog": "Backlog",
+        "footer_help": "Help",
+        "footer_guide": "User guide",
+        "footer_faq": "FAQ",
+        "footer_support": "Support",
+        "footer_legal": "Legal",
+        "footer_privacy": "Privacy Policy",
+        "footer_terms": "Terms of Use",
+        "footer_credits": "Credits and legal",
+        "notice_wotc": 'TCG Game Planner is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.',
+        "notice_scryfall": 'Card data, images and prices from <a href="https://scryfall.com">Scryfall</a>, which is not affiliated with this app. © {{year}} Bruno Botelho.',
+    },
+    "pt": {
+        "html_lang": "pt-BR",
+        "prefix": "pt/",
+        "nav_aria": "Principal",
+        "skip_label": "Pular para o conteúdo",
+        "nav": [
+            ("Recursos", "features", "#features"),
+            ("Guia", "help", "help/"),
+            ("FAQ", "faq", "faq/"),
+            ("Backlog", "backlog", "backlog/"),
+            ("Suporte", "support", "support/"),
+        ],
+        "store_download_top": "Baixar na",
+        "store_soon_top": "Em breve na",
+        "footer_blurb": "Decks, planos de sideboard, torneios e sua coleção para jogadores de Magic: The Gathering. Gratuito no iPhone, iPad e Mac.",
+        "footer_product": "Produto",
+        "footer_features": "Recursos",
+        "footer_releases": "Notas de lançamento",
+        "footer_backlog": "Backlog",
+        "footer_help": "Ajuda",
+        "footer_guide": "Guia do usuário",
+        "footer_faq": "Perguntas frequentes",
+        "footer_support": "Suporte",
+        "footer_legal": "Legal",
+        "footer_privacy": "Política de Privacidade",
+        "footer_terms": "Termos de Uso",
+        "footer_credits": "Créditos e informações legais",
+        "notice_wotc": 'O TCG Game Planner é Conteúdo de Fã não oficial permitido pela <a href="https://company.wizards.com/en/legal/fancontentpolicy">Política de Conteúdo de Fã</a>. Não é aprovado nem endossado pela Wizards. Parte dos materiais utilizados é propriedade da Wizards of the Coast. ©Wizards of the Coast LLC.',
+        "notice_scryfall": 'Dados de cartas, imagens e preços do <a href="https://scryfall.com">Scryfall</a>, que não possui afiliação com este aplicativo. © {{year}} Bruno Botelho.',
+    },
+}
 
 
 def svg(body: str) -> str:
@@ -83,12 +140,12 @@ ICONS = {
 }
 
 
-def store_label(root: str) -> str:
+def store_label(lang_cfg: dict) -> str:
     if APP_STORE_URL:
         return (f'<a class="store" href="{APP_STORE_URL}">{ICONS["phone"]}'
-                '<span><span class="top">Download on the</span><span class="bottom">App Store</span></span></a>')
+                f'<span><span class="top">{lang_cfg["store_download_top"]}</span><span class="bottom">App Store</span></span></a>')
     return (f'<span class="store" role="note">{ICONS["phone"]}'
-            '<span><span class="top">Coming soon to the</span><span class="bottom">App Store</span></span></span>')
+            f'<span><span class="top">{lang_cfg["store_soon_top"]}</span><span class="bottom">App Store</span></span></span>')
 
 
 def parse(fragment: str):
@@ -112,6 +169,116 @@ def fill(text: str, values: dict) -> str:
     return text
 
 
+def build_lang_pages(lang_key: str, pages_dir: Path, layout: str, css_version: str, year: str, urls: list):
+    cfg = LANGS[lang_key]
+    prefix = cfg["prefix"]
+
+    for page in sorted(pages_dir.glob("*.html")):
+        meta, body = parse(page.read_text(encoding="utf-8"))
+        path = meta["path"]
+        if path == "404":
+            target, depth, canonical = OUT / "404.html", 0, BASE_URL
+            lang_root = "/tcg-game-planner/"
+            en_href = "/tcg-game-planner/"
+            pt_href = "/tcg-game-planner/pt/"
+            hreflang_links = ""
+            lang_script = ""
+        else:
+            full_path = prefix + path
+            target = OUT / full_path / "index.html"
+            depth = full_path.count("/")
+            lang_depth = path.count("/")
+            canonical = BASE_URL + full_path
+            urls.append(canonical)
+            root = "../" * depth
+            lang_root = ("../" * lang_depth) or "./"
+            en_href = f"{root}{path}" if path else (root or "./")
+            pt_href = f"{root}pt/{path}"
+            en_canonical = BASE_URL + path
+            pt_canonical = BASE_URL + "pt/" + path
+            hreflang_links = (
+                f'<link rel="alternate" hreflang="en" href="{en_canonical}">\n'
+                f'<link rel="alternate" hreflang="pt-BR" href="{pt_canonical}">\n'
+                f'<link rel="alternate" hreflang="x-default" href="{en_canonical}">\n'
+            )
+            if lang_key == "en":
+                lang_script = (
+                    "<script>"
+                    "(function(){try{"
+                    "var s=localStorage.getItem('tcg_lang');"
+                    "if(s==='pt'){location.replace('" + pt_href + "'+location.hash);return;}"
+                    "if(!s){var l=(navigator.languages&&navigator.languages[0])||navigator.language||'';"
+                    "if(/^pt\\b/i.test(l)){location.replace('" + pt_href + "'+location.hash);}}"
+                    "}catch(e){}})();"
+                    "</script>\n"
+                )
+            else:
+                lang_script = (
+                    "<script>"
+                    "(function(){try{"
+                    "var s=localStorage.getItem('tcg_lang');"
+                    "if(s==='en'){location.replace('" + en_href + "'+location.hash);}"
+                    "}catch(e){}})();"
+                    "</script>\n"
+                )
+
+        if path == "404":
+            root = "/tcg-game-planner/"
+
+        nav = "".join(
+            f'<a href="{lang_root}{href}"' + (' aria-current="page"' if meta.get("nav") == key else "") + f">{label}</a>"
+            for label, key, href in cfg["nav"]
+        )
+        en_active = ' class="active" aria-current="true"' if lang_key == "en" else ""
+        pt_active = ' class="active" aria-current="true"' if lang_key == "pt" else ""
+        lang_toggle = (
+            '<span class="lang-switch" role="group" aria-label="Language / Idioma">'
+            f'<a href="{en_href}"{en_active} lang="en" hreflang="en" title="English" '
+            "onclick=\"try{localStorage.setItem('tcg_lang','en')}catch(e){}\">EN</a>"
+            f'<a href="{pt_href}"{pt_active} lang="pt-BR" hreflang="pt-BR" title="Português (Brasil)" '
+            "onclick=\"try{localStorage.setItem('tcg_lang','pt')}catch(e){}\">PT</a>"
+            '</span>'
+        )
+        title = meta["title"] if meta["title"].endswith("TCG Game Planner") else f'{meta["title"]} · TCG Game Planner'
+        banner = (f'<meta name="apple-itunes-app" content="app-id={APP_STORE_ID}">\n' if APP_STORE_ID else "")
+        values = {
+            "root": root,
+            "lang_root": lang_root,
+            "repo": REPO,
+            "issues": f"{REPO}/issues/new",
+            "store": store_label(cfg),
+            "base_url": BASE_URL,
+            "year": year,
+            "css_version": css_version,
+            "html_lang": cfg["html_lang"],
+            "nav_aria": cfg["nav_aria"],
+            "skip_label": cfg["skip_label"],
+            "footer_blurb": cfg["footer_blurb"],
+            "footer_product": cfg["footer_product"],
+            "footer_features": cfg["footer_features"],
+            "footer_releases": cfg["footer_releases"],
+            "footer_backlog": cfg["footer_backlog"],
+            "footer_help": cfg["footer_help"],
+            "footer_guide": cfg["footer_guide"],
+            "footer_faq": cfg["footer_faq"],
+            "footer_support": cfg["footer_support"],
+            "footer_legal": cfg["footer_legal"],
+            "footer_privacy": cfg["footer_privacy"],
+            "footer_terms": cfg["footer_terms"],
+            "footer_credits": cfg["footer_credits"],
+            "notice_wotc": cfg["notice_wotc"],
+            "notice_scryfall": cfg["notice_scryfall"].replace("{{year}}", year),
+            "hreflang_links": hreflang_links,
+            "lang_script": lang_script,
+            "lang_toggle": lang_toggle,
+        }
+        content = fill(body, values)
+        html = fill(layout, {**values, "title": title, "description": meta["description"], "canonical": canonical,
+                             "nav": nav, "content": content, "smart_banner": banner})
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(html, encoding="utf-8")
+
+
 def main():
     layout = (SRC / "layout.html").read_text(encoding="utf-8")
     if OUT.exists():
@@ -120,33 +287,11 @@ def main():
 
     # A new stylesheet gets a new URL, so browsers never pair fresh pages with a cached old one.
     css_version = hashlib.sha256((SRC / "assets" / "site.css").read_bytes()).hexdigest()[:10]
+    year = str(datetime.date.today().year)
     urls = []
-    for page in sorted((SRC / "pages").glob("*.html")):
-        meta, body = parse(page.read_text(encoding="utf-8"))
-        path = meta["path"]
-        if path == "404":
-            target, depth, canonical = OUT / "404.html", 0, BASE_URL
-        else:
-            target = OUT / path / "index.html"
-            depth = path.count("/")
-            canonical = BASE_URL + path
-            urls.append(canonical)
-        root = "../" * depth
-        nav = "".join(
-            f'<a href="{root}{href}"' + (' aria-current="page"' if meta.get("nav") == key else "") + f">{label}</a>"
-            for label, key, href in NAV
-        )
-        title = meta["title"] if meta["title"].endswith("TCG Game Planner") else f'{meta["title"]} · TCG Game Planner'
-        banner = (f'<meta name="apple-itunes-app" content="app-id={APP_STORE_ID}">\n' if APP_STORE_ID else "")
-        values = {
-            "root": root, "repo": REPO, "issues": f"{REPO}/issues/new", "store": store_label(root),
-            "base_url": BASE_URL, "year": str(datetime.date.today().year), "css_version": css_version,
-        }
-        content = fill(body, values)
-        html = fill(layout, {**values, "title": title, "description": meta["description"], "canonical": canonical,
-                             "nav": nav, "content": content, "smart_banner": banner})
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(html, encoding="utf-8")
+
+    build_lang_pages("en", SRC / "pages", layout, css_version, year, urls)
+    build_lang_pages("pt", SRC / "pages" / "pt", layout, css_version, year, urls)
 
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}sitemap.xml\n", encoding="utf-8")

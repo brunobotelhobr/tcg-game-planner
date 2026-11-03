@@ -1,0 +1,201 @@
+<!--
+title: Guia do usuário
+description: Como o TCG Game Planner funciona: coleção, decks, planos de sideboard, metagame, torneios, análises, contador de vida, dados de cartas e backups.
+path: help/
+nav: help
+-->
+<div class="wrap">
+  <header class="page-head prose">
+    <span class="eyebrow">Guia do usuário</span>
+    <h1>Como o TCG Game Planner funciona</h1>
+    <p class="lead">Um passeio por cada parte do aplicativo, na ordem em que você provavelmente vai usar. Procura uma resposta rápida? Veja as <a href="{{lang_root}}faq/">Perguntas frequentes (FAQ)</a>.</p>
+  </header>
+
+  <div class="docs">
+    <nav class="toc" aria-label="Nesta página">
+      <p>Nesta página</p>
+      <ol>
+        <li><a href="#start">Primeiros passos</a></li>
+        <li><a href="#profile">Seu perfil</a></li>
+        <li><a href="#collection">Coleção</a></li>
+        <li><a href="#decks">Decks</a></li>
+        <li><a href="#sideboard">Planos de sideboard</a></li>
+        <li><a href="#metagame">Metagame</a></li>
+        <li><a href="#tournaments">Torneios</a></li>
+        <li><a href="#analytics">Análises</a></li>
+        <li><a href="#life">Contador de vida</a></li>
+        <li><a href="#lookup">Consultar carta</a></li>
+        <li><a href="#update">Mantendo os dados atualizados</a></li>
+        <li><a href="#backups">Backups e novos aparelhos</a></li>
+        <li><a href="#mac">No Mac</a></li>
+        <li><a href="#trouble">Solução de problemas</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+      <section id="start">
+        <h2>Primeiros passos</h2>
+        <p>O aplicativo abre com dados de exemplo para que todas as telas tenham algo para mostrar: alguns formatos e seus arquétipos, um deck de exemplo com planos de sideboard, um torneio e uma pequena coleção. Você pode editar tudo ou apagar o que não precisar.</p>
+        <p>No iPhone, o aplicativo tem cinco abas: <strong>Coleção</strong>, <strong>Decks</strong>, <strong>Metagame</strong>, <strong>Torneios</strong> e <strong>Análises</strong>. As Configurações abrem ao tocar na sua foto de perfil (ou iniciais) no canto superior esquerdo de cada aba. No iPad e no Mac, essas mesmas seções e as Configurações ficam na barra lateral.</p>
+        <p>O aplicativo segue o idioma do seu aparelho. Para escolher manualmente, vá em Configurações › Idioma: Sistema, English ou Português (Brasil).</p>
+        <p>Em Configurações › Sobre você vê a versão do aplicativo e os links para este site: o guia, o FAQ, o suporte e as políticas.</p>
+      </section>
+
+      <section id="profile">
+        <h2>Seu perfil</h2>
+        <p>Em Configurações › Perfil do Jogador você informa seu nome, e-mail e foto. Ao adicionar uma foto, é possível movê-la e ajustá-la dentro de uma moldura circular.</p>
+        <ul>
+          <li>Sua foto ou iniciais abrem as Configurações em qualquer aba no iPhone.</li>
+          <li>O contador de vida e seu histórico mostram seu nome em vez de "Eu".</li>
+          <li>Os relatórios de torneio exibem seu nome, e-mail e foto.</li>
+        </ul>
+        <p>O perfil fica salvo apenas no seu dispositivo e vai junto nos seus backups. Ele nunca é enviado para nenhum servidor.</p>
+      </section>
+
+      <section id="collection">
+        <h2>Coleção</h2>
+        <p>A aba Coleção possui quatro listas:</p>
+        <div class="table-wrap"><table>
+          <tr><th>Lista</th><th>O que ela guarda</th></tr>
+          <tr><td>Coleção</td><td>As cópias que você tem em mãos e seus proxies.</td></tr>
+          <tr><td>A Caminho</td><td>Cópias que você comprou e que ainda não chegaram.</td></tr>
+          <tr><td>Desejadas</td><td>Cópias que você está procurando, mais as cópias que seus decks ainda precisam.</td></tr>
+          <tr><td>Arquivo</td><td>Cópias que você possui, mas mantém fora de jogo. Os decks nunca usam cópias arquivadas.</td></tr>
+        </table></div>
+
+        <h3>Adicionando uma carta</h3>
+        <ol>
+          <li>Toque em <strong>+</strong> e digite o nome da carta. Nomes em português também funcionam; a carta é salva com seu nome oficial em inglês.</li>
+          <li>Defina quantas cópias você tem em mãos, a caminho, deseja, usa como proxy ou mantém no arquivo.</li>
+          <li>Escolha o estado de conservação (M, NM, SP, MP, HP, D), idioma e acabamento (foil ou normal), e marque se é assinada ou alterada.</li>
+          <li>Escolha a edição entre todas as impressões catalogadas pelo Scryfall. "Apenas Possuídas" mostra somente as edições que você já tem.</li>
+        </ol>
+        <p>Uma carta alterada ou assinada pode ter sua própria foto anexada e recortada no formato da carta.</p>
+
+        <h3>Lotes (Stacks)</h3>
+        <p>Cada combinação de edição, acabamento, estado e idioma forma uma linha própria (ou lote). Quatro cópias de Revised e quatro de Quarta Edição de uma mesma carta são dois lotes distintos: são itens diferentes na coleção, com preços diferentes.</p>
+
+        <h3>Encontrando cartas</h3>
+        <p>Busque pelo nome e use o botão de filtro ao lado do campo de busca para filtrar por deck, mostrar apenas cartas em decks, cartas faltando ou sem edição definida, mudar a ordenação ou abrir os filtros avançados (cores, valor de mana, tipo e subtipo, coleção/set, artista, texto de regras, formato, estado, idioma, foil, assinada, alterada, Reserved List e tags). A barra superior alterna entre lista e grade de imagens.</p>
+
+        <h3>Valor</h3>
+        <p>O cartão de resumo soma o valor da lista em dólares americanos (USD) considerando a edição e o acabamento exatos de cada lote. Um preço exibido com <strong>~$</strong> é uma estimativa: quando não há preço para aquele acabamento exato, usa-se o mais próximo disponível. Uma carta sem preço cadastrado conta como zero.</p>
+
+        <h3>Exportação</h3>
+        <p>O botão de compartilhar no cartão de resumo de cada lista oferece:</p>
+        <ul>
+          <li><strong>Copiar Lista</strong> e <strong>Compartilhar Lista</strong> — as linhas visíveis na tela em formato texto, uma por linha, como <code>4x Lightning Bolt (LEA)</code>.</li>
+          <li><strong>Exportar CSV</strong> — as mesmas linhas com todos os campos armazenados pelo aplicativo, um em cada coluna: quantidades, estado, idioma, edição, código da coleção, artista, preços, texto e atributos da carta e sua validade em cada formato.</li>
+        </ul>
+        <p>Ambas as opções respeitam sua busca e filtros ativos no momento.</p>
+      </section>
+
+      <section id="decks">
+        <h2>Decks</h2>
+        <p>Crie um deck na aba Decks e escolha nome, formato e carta de capa. Adicione cartas uma a uma ou use <strong>Importar Lista</strong> no menu do deck para colar uma lista no formato tradicional, uma carta por linha, como <code>4 Lightning Bolt</code>. <strong>Exportar Lista</strong> copia o deck de volta no mesmo formato.</p>
+        <p>As cartas são agrupadas em criaturas, feitiços e mágicas instantâneas, encantamentos, artefatos, outros, terrenos, sideboard e maybeboard. O maybeboard guarda cartas que você está testando ou considerando: ele nunca conta para o tamanho, preço ou completude do deck.</p>
+        <p>O menu de visualização alterna entre <strong>Lista</strong>, <strong>Lista com Arte</strong> e <strong>Pilhas de Cartas</strong>, onde cada seção é exibida como cartas reais empilhadas.</p>
+
+        <h3>Como os decks usam sua coleção</h3>
+        <p>Um deck reserva cópias específicas da sua coleção: primeiro as cópias em mãos, depois proxies e por fim cópias a caminho. Uma cópia reservada por um deck não fica livre para outro, permitindo saber exatamente o que você precisaria trocar de um deck para outro.</p>
+        <ul>
+          <li><strong>Faltando</strong> significa que nenhuma cópia livre cobre aquele espaço no deck.</li>
+          <li><strong>Em Decks</strong> na aba Coleção mostra quantas cópias daquele lote estão reservadas.</li>
+          <li>Ao escolher um lote específico para uma carta no deck, aquele espaço fica vinculado exatamente àquele lote (por exemplo, uma foil específica).</li>
+          <li>Arquivar um deck libera todas as cópias que ele reservava. Excluir o deck também.</li>
+        </ul>
+
+        <h3>Snapshots</h3>
+        <p>A opção <strong>Snapshots</strong> no menu do deck salva uma fotografia da lista atual para que você possa comparar mudanças depois ou restaurar uma versão anterior.</p>
+      </section>
+
+      <section id="sideboard">
+        <h2>Planos de sideboard</h2>
+        <p>Abra um deck e escolha <strong>Planos de Sideboard</strong>. Selecione um arquétipo oponente e defina quais cartas entram e saem no play (começando) e no draw (comprando), além de anotações sobre a matchup. O plano avisa quando a quantidade de cartas que entram e saem não está balanceada.</p>
+        <p>A <strong>Matriz de Sideboard</strong> mostra todos os planos de uma só vez: uma linha por carta, uma coluna por arquétipo dividida entre play e draw. Toque em qualquer célula para ajustar. A partir da matriz você pode exportar uma planilha (<code>.xlsx</code>), e a partir da lista de planos pode exportar um guia de sideboard em PDF.</p>
+      </section>
+
+      <section id="metagame">
+        <h2>Metagame</h2>
+        <p>A aba Metagame reúne seus formatos e os arquétipos de cada um, organizados por tier, com suas cores e uma carta de destaque. Os arquétipos que você enfrenta viram as colunas da sua matriz de sideboard e as linhas das suas análises.</p>
+        <p>Todo formato possui também um arquétipo genérico ("Outros / Rogue") para os decks que você não acompanha separadamente. As banlists e a validade das cartas vêm do Scryfall e são atualizadas a cada execução do botão Atualizar.</p>
+      </section>
+
+      <section id="tournaments">
+        <h2>Torneios</h2>
+        <p>Crie um torneio informando nome, data e o deck utilizado. Os campos <strong>Jogadores</strong> e <strong>Colocação Final</strong> são opcionais, mas o relatório precisa de ambos para mostrar sua classificação, como "5º de 18".</p>
+        <p>Registre cada rodada: o deck do oponente, o nome do jogador adversário, jogos vencidos e perdidos (ou bye) e suas anotações. Você pode ditar as notas por voz; a transcrição é feita diretamente no seu dispositivo.</p>
+        <p>Na edição do torneio há também três campos de texto para o relatório: por que você escolheu o deck, erros e aprendizados (takeaways) e notas gerais do evento.</p>
+
+        <h3>Relatório de torneio</h3>
+        <p>O relatório transforma o torneio em um material pronto para compartilhar: seu perfil, o deck, colocação e pontuação, cada rodada e, opcionalmente, seus textos, a decklist completa e o guia de sideboard. Escolha quais seções incluir e compartilhe como imagens no formato vertical de celular (ótimo para WhatsApp e redes sociais) ou como PDF.</p>
+      </section>
+
+      <section id="analytics">
+        <h2>Análises</h2>
+        <ul>
+          <li><strong>Por Deck</strong> — escolha um dos seus decks para ver sua taxa de vitória, histórico geral e desempenho detalhado contra cada arquétipo do formato, inclusive aqueles que você ainda não enfrentou. Toque em uma matchup para ver as rodadas correspondentes.</li>
+          <li><strong>Por Oponente</strong> — todos os adversários que você registrou pelo nome, com sua taxa de vitória e histórico contra cada um. Toque em um nome para ver as últimas partidas contra aquela pessoa e com quais decks você jogou. Apenas rodadas com o nome do oponente preenchido entram nessa visão.</li>
+        </ul>
+        <p>Ambas as visões podem ser filtradas por período (últimos 30 ou 90 dias, este ano ou intervalo personalizado) e ordenadas por taxa de vitória ou número de partidas. Rodadas de bye não entram nas estatísticas por matchup nem por oponente.</p>
+      </section>
+
+      <section id="life">
+        <h2>Contador de vida</h2>
+        <p>Abra o contador a partir da aba Torneios (ícone do dado de 20 lados). Ele suporta de dois a seis jogadores, vida inicial de 20, 30, 40 ou qualquer valor personalizado, marcadores de veneno, escolha de cor por jogador e layout de mesa para partidas presenciais.</p>
+        <p>O histórico agrupa toques rápidos no mesmo jogador em um único registro (por exemplo, tocar quatro vezes em menos aparece como −4). Você também pode filtrar o histórico para ver apenas suas alterações ou apenas as dos oponentes.</p>
+      </section>
+
+      <section id="lookup">
+        <h2>Consultar carta</h2>
+        <p>A função Consultar Carta busca qualquer carta de Magic: texto oficial (Oracle), custo de mana, todas as edições e preços, além das regras e esclarecimentos oficiais (rulings). Os botões de lojas, disponíveis tanto aqui quanto nos detalhes de qualquer carta, abrem a página da carta na LigaMagic, CardTrader, Card Kingdom e Star City Games dentro do próprio app. Você pode escolher quais lojas exibir em Configurações › Lojas de Cartas; a LigaMagic já vem ativada por padrão quando a região do aparelho é o Brasil.</p>
+      </section>
+
+      <section id="update">
+        <h2>Mantendo os dados atualizados</h2>
+        <p>O botão <strong>Atualizar</strong> (seta circular) atualiza de uma só vez os preços, edições, regras (rulings) e banlists de todas as cartas da sua coleção e dos seus decks, além de baixar as imagens que ainda estiverem faltando. Ele também roda automaticamente uma vez por dia ao abrir o aplicativo.</p>
+        <p>A atualização baixa o catálogo diário do Scryfall, por isso a primeira execução em um aparelho novo pode levar alguns minutos e é melhor fazê-la no Wi-Fi. Todo o restante do aplicativo funciona offline.</p>
+      </section>
+
+      <section id="backups">
+        <h2>Backups e novos aparelhos</h2>
+        <p>Em Configurações › Backups, o aplicativo salva uma cópia dos seus dados uma vez por dia (e também após edições, se a opção <strong>Backup ao alterar</strong> estiver ligada). Ele mantém um backup por dia pelo <strong>Período de Retenção</strong> que você escolher.</p>
+        <div class="callout warn">
+          <strong>No iPhone, escolha uma pasta no iCloud Drive.</strong>
+          <p>Enquanto você não escolher uma pasta em <strong>Destino</strong>, os backups do iPhone ficam salvos apenas localmente dentro do próprio aparelho ("Apenas pasta local"). No Mac, o padrão já é iCloud Drive › Sideboard Planner.</p>
+        </div>
+        <p>Escolha a mesma pasta do iCloud Drive em todos os seus dispositivos. Com a opção <strong>Avisar sobre backup mais recente ao abrir</strong> ativada, o aplicativo oferece restaurar automaticamente quando encontra um backup mais novo feito em outro aparelho. O aplicativo não faz sincronização simultânea em tempo real: ele restaura o backup mais recente, substituindo os dados locais daquele dispositivo.</p>
+
+        <h3>Backup manual</h3>
+        <p><strong>Exportar Backup</strong> salva um arquivo <code>.sqlite</code> que você pode guardar ou enviar (inclusive via AirDrop). <strong>Importar Backup</strong> restaura esse arquivo. Backups de versões antigas do aplicativo também são aceitos.</p>
+
+        <h3>O que entra no backup</h3>
+        <ul>
+          <li>Incluído: decks, coleção, torneios, formatos e arquétipos, planos de sideboard, snapshots, contador de vida, seu perfil e as fotos anexadas às cartas.</li>
+          <li>Não incluído: o cache de dados e imagens do Scryfall (basta rodar o Atualizar para baixá-los novamente) e preferências locais como o idioma.</li>
+        </ul>
+      </section>
+
+      <section id="mac">
+        <h2>No Mac</h2>
+        <ul>
+          <li><kbd>⌘</kbd> <kbd>N</kbd> cria um novo deck; <kbd>⌘</kbd> <kbd>1</kbd> a <kbd>⌘</kbd> <kbd>6</kbd> alternam entre as seções (também disponíveis no menu Ir).</li>
+          <li>As exportações abrem o painel padrão de salvar arquivos do macOS.</li>
+          <li>Seus dados ficam armazenados em <code>~/Library/Application Support/TCGGamePlanner</code>.</li>
+        </ul>
+      </section>
+
+      <section id="trouble">
+        <h2>Solução de problemas</h2>
+        <ul>
+          <li><strong>Uma carta está sem edição, custo de mana ou imagem.</strong> Toque em Atualizar. Abrir a carta ou o deck também busca os dados que faltam.</li>
+          <li><strong>A atualização falhou.</strong> Verifique sua conexão com a internet e tente novamente mais tarde; o Scryfall pode estar temporariamente instável.</li>
+          <li><strong>Um backup não aparece no outro aparelho.</strong> Confirme se ambos estão configurados para a mesma pasta no iCloud Drive e se o iCloud Drive já terminou de sincronizar o arquivo.</li>
+          <li><strong>A versão do aplicativo</strong> pode ser conferida em Configurações › Sobre.</li>
+        </ul>
+        <p>Ainda precisa de ajuda? <a href="{{lang_root}}support/">Abra um chamado</a>.</p>
+      </section>
+    </article>
+  </div>
+</div>
+
