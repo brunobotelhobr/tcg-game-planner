@@ -34,8 +34,8 @@ BASE_URL = "https://brunobotelhobr.github.io/tcg-game-planner/"
 REPO = "https://github.com/brunobotelhobr/tcg-game-planner"
 
 # Release day: set both, rebuild. Until then every store link reads "Coming soon to the App Store".
-APP_STORE_URL = ""  # e.g. "https://apps.apple.com/app/id1234567890"
-APP_STORE_ID = ""   # e.g. "1234567890", for the Smart App Banner
+APP_STORE_URL = "https://apps.apple.com/app/tcg-game-planner/id6828544103"  # Universal App Store URL (iOS, iPadOS & macOS)
+APP_STORE_ID = "6828544103"   # Smart App Banner app-id
 
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"

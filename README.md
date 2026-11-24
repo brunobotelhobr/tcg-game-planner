@@ -3,6 +3,7 @@
 The public website and issue tracker for **TCG Game Planner**, a free app for Magic: The Gathering players on iPhone, iPad and Mac. This repository holds the website and the issue tracker.
 
 - Website: https://brunobotelhobr.github.io/tcg-game-planner/
+- App Store (iPhone, iPad & Mac): https://apps.apple.com/app/tcg-game-planner/id6828544103
 - Get help or report a bug: https://brunobotelhobr.github.io/tcg-game-planner/support/
 - Privacy Policy: https://brunobotelhobr.github.io/tcg-game-planner/privacy/
 
