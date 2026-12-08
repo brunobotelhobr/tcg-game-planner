@@ -54,19 +54,20 @@ nav: help
 
       <section id="collection">
         <h2>Coleção</h2>
-        <p>A aba Coleção possui quatro listas:</p>
+        <p>A aba Coleção possui cinco listas:</p>
         <div class="table-wrap"><table>
           <tr><th>Lista</th><th>O que ela guarda</th></tr>
           <tr><td>Coleção</td><td>As cópias que você tem em mãos e seus proxies.</td></tr>
           <tr><td>A Caminho</td><td>Cópias que você comprou e que ainda não chegaram.</td></tr>
           <tr><td>Desejadas</td><td>Cópias que você está procurando, mais as cópias que seus decks ainda precisam. Ative <strong>Sempre Marcar Proxy como Desejada</strong> em Configurações › Coleção para incluir automaticamente toda cópia em proxy como desejada.</td></tr>
+          <tr><td>Trocas (Trade)</td><td>Cópias separadas para troca ou venda, com preço de venda customizado opcional. Os decks nunca reservam cópias dessa lista.</td></tr>
           <tr><td>Arquivo</td><td>Cópias que você possui, mas mantém fora de jogo. Os decks nunca usam cópias arquivadas.</td></tr>
         </table></div>
 
         <h3>Adicionando uma carta</h3>
         <ol>
           <li>Toque em <strong>+</strong> e digite o nome da carta. Nomes em português também funcionam; a carta é salva com seu nome oficial em inglês.</li>
-          <li>Defina quantas cópias você tem em mãos, a caminho, deseja, usa como proxy ou mantém no arquivo.</li>
+          <li>Defina quantas cópias você tem em mãos, a caminho, deseja, usa como proxy, separa para troca ou mantém no arquivo.</li>
           <li>Escolha o estado de conservação (M, NM, SP, MP, HP, D), idioma e acabamento (foil ou normal), e marque se é assinada ou alterada.</li>
           <li>Escolha a edição entre todas as impressões catalogadas pelo Scryfall. "Apenas Possuídas" mostra somente as edições que você já tem.</li>
         </ol>
@@ -79,7 +80,7 @@ nav: help
         <p>Busque pelo nome e use o botão de filtro ao lado do campo de busca para filtrar por deck, mostrar apenas cartas em decks, cartas faltando ou sem edição definida, mudar a ordenação ou abrir os filtros avançados (cores, valor de mana, tipo e subtipo, coleção/set, artista, texto de regras, formato, estado, idioma, foil, assinada, alterada, Reserved List e tags). A barra superior alterna entre lista e grade de imagens.</p>
 
         <h3>Valor</h3>
-        <p>O cartão de resumo soma o valor da lista em dólares americanos (USD) considerando a edição e o acabamento exatos de cada lote. Um preço exibido com <strong>~$</strong> é uma estimativa: quando não há preço para aquele acabamento exato, usa-se o mais próximo disponível. Uma carta sem preço cadastrado conta como zero.</p>
+        <p>O cartão de resumo soma o valor da lista considerando a edição e o acabamento exatos de cada lote, a partir dos preços em dólares (USD) do Scryfall com conversão opcional para a moeda escolhida nas Configurações (além de preço de venda customizado na aba Trocas). Um preço exibido com <strong>~</strong> antes da moeda é uma estimativa: quando não há preço para aquele acabamento exato, usa-se o mais próximo disponível. Uma carta sem preço cadastrado conta como zero.</p>
 
         <h3>Exportação</h3>
         <p>O botão de compartilhar no cartão de resumo de cada lista oferece:</p>
@@ -94,7 +95,7 @@ nav: help
         <h2>Decks</h2>
         <p>Crie um deck na aba Decks e escolha nome, formato e carta de capa. Adicione cartas uma a uma ou use <strong>Importar Lista</strong> no menu do deck para colar uma lista no formato tradicional, uma carta por linha, como <code>4 Lightning Bolt</code>. <strong>Exportar Lista</strong> copia o deck de volta no mesmo formato.</p>
         <p>As cartas são agrupadas em criaturas, feitiços e mágicas instantâneas, encantamentos, artefatos, outros, terrenos, sideboard e maybeboard. O maybeboard guarda cartas que você está testando ou considerando: ele nunca conta para o tamanho, preço ou completude do deck.</p>
-        <p>O menu de visualização alterna entre <strong>Lista</strong>, <strong>Lista com Arte</strong> e <strong>Pilhas de Cartas</strong>, onde cada seção é exibida como cartas reais empilhadas.</p>
+        <p>O menu de visualização alterna entre <strong>Lista</strong>, <strong>Lista com Arte</strong> e <strong>Pilhas de Cartas</strong>, onde cada seção é exibida como cartas reais empilhadas. Nos detalhes de uma carta, use as setas ao lado da imagem para navegar entre a carta anterior e a próxima com salvamento automático.</p>
 
         <h3>Como os decks usam sua coleção</h3>
         <p>Um deck reserva cópias específicas da sua coleção: primeiro as cópias em mãos, depois proxies e por fim cópias a caminho. Uma cópia reservada por um deck não fica livre para outro, permitindo saber exatamente o que você precisaria trocar de um deck para outro.</p>
@@ -102,6 +103,7 @@ nav: help
           <li><strong>Faltando</strong> significa que nenhuma cópia livre cobre aquele espaço no deck.</li>
           <li><strong>Em Decks</strong> na aba Coleção mostra quantas cópias daquele lote estão reservadas.</li>
           <li>Ao escolher um lote específico para uma carta no deck, aquele espaço fica vinculado exatamente àquele lote (por exemplo, uma foil específica).</li>
+          <li>Toque em <strong>Gerenciar na Coleção</strong> em qualquer carta do deck (ou em <strong>Abrir Deck</strong> na alocação de uma carta da Coleção) para ajustar quantidades e reservas diretamente.</li>
           <li>Arquivar um deck libera todas as cópias que ele reservava. Excluir o deck também.</li>
         </ul>
 
@@ -111,8 +113,8 @@ nav: help
 
       <section id="sideboard">
         <h2>Planos de sideboard</h2>
-        <p>Abra um deck e escolha <strong>Planos de Sideboard</strong>. Selecione um arquétipo oponente e defina quais cartas entram e saem no play (começando) e no draw (comprando), além de anotações sobre a matchup. O plano avisa quando a quantidade de cartas que entram e saem não está balanceada.</p>
-        <p>A <strong>Matriz de Sideboard</strong> mostra todos os planos de uma só vez: uma linha por carta, uma coluna por arquétipo dividida entre play e draw. Toque em qualquer célula para ajustar. A partir da matriz você pode exportar uma planilha (<code>.xlsx</code>), e a partir da lista de planos pode exportar um guia de sideboard em PDF.</p>
+        <p>Abra um deck e escolha <strong>Planos de Sideboard</strong>. Selecione um arquétipo oponente e defina quais cartas entram e saem no play (começando) e no draw (comprando) — ou mantenha ambos unificados quando forem iguais — além de anotações sobre a matchup. O plano avisa quando a quantidade de cartas que entram e saem não está balanceada.</p>
+        <p>A <strong>Matriz de Sideboard</strong> mostra todos os planos de uma só vez: uma linha por carta, uma coluna por arquétipo dividida entre play e draw. Toque em qualquer célula para ajustar. A partir da matriz você pode exportar uma planilha (<code>.xlsx</code>), e a partir da lista de planos pode exportar um guia de sideboard em PDF com opções de layout personalizáveis.</p>
       </section>
 
       <section id="metagame">
@@ -134,10 +136,10 @@ nav: help
       <section id="analytics">
         <h2>Análises</h2>
         <ul>
-          <li><strong>Por Deck</strong> — escolha um dos seus decks para ver sua taxa de vitória, histórico geral e desempenho detalhado contra cada arquétipo do formato, inclusive aqueles que você ainda não enfrentou. Toque em uma matchup para ver as rodadas correspondentes.</li>
-          <li><strong>Por Oponente</strong> — todos os adversários que você registrou pelo nome, com sua taxa de vitória e histórico contra cada um. Toque em um nome para ver as últimas partidas contra aquela pessoa e com quais decks você jogou. Apenas rodadas com o nome do oponente preenchido entram nessa visão.</li>
+          <li><strong>Por Deck</strong> — todos os decks por padrão ou um deck específico: sua taxa de vitória, histórico geral e desempenho detalhado contra cada arquétipo do formato, inclusive aqueles que você ainda não enfrentou. Toque em uma matchup para ver as rodadas correspondentes.</li>
+          <li><strong>Por Oponente</strong> — todos os adversários registrados pelo nome (além de oponentes sem nome e byes, mantendo a taxa de vitória consistente entre as abas), com sua taxa de vitória e histórico contra cada um. Toque em um nome para ver as últimas partidas contra aquela pessoa e com quais decks você jogou.</li>
         </ul>
-        <p>Ambas as visões podem ser filtradas por período (últimos 30 ou 90 dias, este ano ou intervalo personalizado) e ordenadas por taxa de vitória ou número de partidas. Rodadas de bye não entram nas estatísticas por matchup nem por oponente.</p>
+        <p>Ambas as visões lembram seus filtros ativos, podem ser filtradas por período (últimos 30 ou 90 dias, este ano ou intervalo personalizado) e ordenadas por taxa de vitória ou número de partidas. Você também pode editar ou adicionar arquétipos diretamente pelas listas de matchups e torneios.</p>
       </section>
 
       <section id="life">
@@ -160,11 +162,11 @@ nav: help
       <section id="backups">
         <h2>Backups e novos aparelhos</h2>
         <p>Em Configurações › Backups, o aplicativo salva uma cópia dos seus dados uma vez por dia (e também após edições, se a opção <strong>Backup ao alterar</strong> estiver ligada). Ele mantém um backup por dia pelo <strong>Período de Retenção</strong> que você escolher.</p>
-        <div class="callout warn">
-          <strong>No iPhone, escolha uma pasta no iCloud Drive.</strong>
-          <p>Enquanto você não escolher uma pasta em <strong>Destino</strong>, os backups do iPhone ficam salvos apenas localmente dentro do próprio aparelho ("Apenas pasta local"). No Mac, o padrão já é iCloud Drive › Sideboard Planner.</p>
+        <div class="callout">
+          <strong>Pastas padrão de backup</strong>
+          <p>No iPhone e no iPad, o padrão já é a pasta do app no <strong>iCloud Drive</strong> automaticamente quando você está conectado ao iCloud (usando pasta local apenas se o iCloud estiver desativado). No Mac, o padrão é iCloud Drive › Sideboard Planner. Para sincronizar entre iPhone e Mac, escolha a mesma pasta do iCloud Drive em <strong>Destino</strong> nos dois aparelhos.</p>
         </div>
-        <p>Escolha a mesma pasta do iCloud Drive em todos os seus dispositivos. Com a opção <strong>Avisar sobre backup mais recente ao abrir</strong> ativada, o aplicativo oferece restaurar automaticamente quando encontra um backup mais novo feito em outro aparelho. O aplicativo não faz sincronização simultânea em tempo real: ele restaura o backup mais recente, substituindo os dados locais daquele dispositivo.</p>
+        <p>Com a opção <strong>Avisar sobre backup mais recente ao abrir</strong> ativada, o aplicativo oferece restaurar automaticamente quando encontra um backup mais novo feito em outro aparelho. O aplicativo não faz sincronização simultânea em tempo real: ele restaura o backup mais recente, substituindo os dados locais daquele dispositivo.</p>
 
         <h3>Backup manual</h3>
         <p><strong>Exportar Backup</strong> salva um arquivo <code>.sqlite</code> que você pode guardar ou enviar (inclusive via AirDrop). <strong>Importar Backup</strong> restaura esse arquivo. Backups de versões antigas do aplicativo também são aceitos.</p>
@@ -179,7 +181,7 @@ nav: help
       <section id="mac">
         <h2>No Mac</h2>
         <ul>
-          <li><kbd>⌘</kbd> <kbd>N</kbd> cria um novo deck; <kbd>⌘</kbd> <kbd>1</kbd> a <kbd>⌘</kbd> <kbd>6</kbd> alternam entre as seções (também disponíveis no menu Ir).</li>
+          <li><kbd>⌘</kbd> <kbd>N</kbd> cria um novo deck; <kbd>⌘</kbd> <kbd>1</kbd> a <kbd>⌘</kbd> <kbd>6</kbd> alternam entre as seções (também disponíveis no menu Ir); <kbd>⌘</kbd> <kbd>[</kbd> e <kbd>⌘</kbd> <kbd>]</kbd> vão para a carta anterior ou próxima nos detalhes da carta.</li>
           <li>As exportações abrem o painel padrão de salvar arquivos do macOS.</li>
           <li>Seus dados ficam armazenados em <code>~/Library/Application Support/TCGGamePlanner</code>.</li>
         </ul>

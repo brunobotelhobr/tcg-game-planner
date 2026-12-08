@@ -91,7 +91,7 @@
       <p>From <a href="https://scryfall.com">Scryfall</a>: names, mana costs, types and text, editions, images, rulings and legality. Scryfall is not affiliated with the app.</p>
     </div></details>
     <details id="prices"><summary>Where do the prices come from, and in what currency?</summary><div>
-      <p>From Scryfall, in US dollars. Scryfall's dollar prices are market prices from TCGplayer, a US store, so they reflect the US market rather than prices in your country. The store links on every card (LigaMagic, CardTrader, Card Kingdom, Star City Games) show what those stores charge; choose which ones appear in Settings › Card Stores.</p>
+      <p>From Scryfall, in US dollars (market prices from TCGplayer). You can also configure a currency symbol and conversion rate in Settings, and set optional custom sell prices on the Trade list. The store links on every card (LigaMagic, CardTrader, Card Kingdom, Star City Games) show what those stores charge; choose which ones appear in Settings › Card Stores.</p>
     </div></details>
     <details id="price-updates"><summary>How often are prices updated?</summary><div>
       <p>Scryfall refreshes its prices about once a day. The app downloads them when you tap Update, and on its own once a day when you open it.</p>
@@ -118,11 +118,12 @@
 
   <section class="faq-group" id="collection">
     <h2>Collection</h2>
-    <details id="lists"><summary>What is the difference between Collection, On the Way, Want and Archive?</summary><div>
+    <details id="lists"><summary>What is the difference between Collection, On the Way, Want, Trade and Archive?</summary><div>
       <ul>
         <li><strong>Collection</strong>: copies in hand, and proxies.</li>
         <li><strong>On the Way</strong>: copies you bought that have not arrived.</li>
         <li><strong>Want</strong>: copies you are looking for, plus what your decks still need.</li>
+        <li><strong>Trade</strong>: copies set aside for trading or sale, with optional custom sell prices. Decks never take them.</li>
         <li><strong>Archive</strong>: copies you own but keep out of play. Decks never take them.</li>
       </ul>
     </div></details>
@@ -133,7 +134,7 @@
       <p>Each edition, finish, condition and language is its own row. Four Revised and four Fourth Edition copies are different things to own, worth different money.</p>
     </div></details>
     <details id="value"><summary>How is the collection's value calculated?</summary><div>
-      <p>The overview totals the list in US dollars, at the price of each row's own edition and finish.</p>
+      <p>The overview totals the list starting from Scryfall US dollar prices (or your custom sell prices on the Trade list) at each row's own edition and finish, converted to the currency selected in Settings.</p>
     </div></details>
     <details id="extras"><summary>Can I record foil, signed, altered or graded cards?</summary><div>
       <p>Foil or non-foil, condition (M, NM, SP, MP, HP, D), language, signed and altered, with your own photo of the card. Graded cards (PSA, BGS) are not supported.</p>
@@ -173,11 +174,11 @@
     <details id="placement"><summary>Why does my report show "Best Win Streak" instead of my placement?</summary><div>
       <p>Fill in both <strong>Players</strong> and <strong>Final Placement</strong> in Edit Tournament. The report then shows your standing, such as "5th of 18".</p>
     </div></details>
-    <details id="by-opponent"><summary>Why is an opponent missing from Analytics › By Opponent?</summary><div>
-      <p>Only rounds with the opponent's name filled in count there. Add the name to the round.</p>
+    <details id="by-opponent"><summary>How are opponents grouped in Analytics › By Opponent?</summary><div>
+      <p>Named opponents are grouped case-insensitively by name, while rounds without a filled-in opponent name appear under Unknown and byes appear under Bye so your overall win rate stays consistent across tabs.</p>
     </div></details>
     <details id="byes"><summary>How are byes counted?</summary><div>
-      <p>A bye is recorded as a 2-0 win and counts in the tournament's record and win rate. It is left out of the matchup and opponent breakdowns, since there was no opponent.</p>
+      <p>A bye is recorded as a 2-0 win and counts in the tournament's record and overall win rate, as well as in the Bye bucket under Analytics › By Opponent (without affecting format archetype matchups).</p>
     </div></details>
     <details id="report"><summary>Can I share a tournament report?</summary><div>
       <p>Yes, as phone-sized images for chats and social media, or as a PDF. You choose which sections it includes.</p>
@@ -195,8 +196,8 @@
     <details id="sync"><summary>Does it sync between my iPhone, iPad and Mac?</summary><div>
       <p>Not live. Each device backs up once a day to a folder. Choose the same iCloud Drive folder on every device, and the app offers to restore when it finds a newer backup from another one. Restoring replaces the data on that device.</p>
     </div></details>
-    <details id="iphone-local"><summary>Why does Settings say "Local folder only" on my iPhone?</summary><div>
-      <p>Until you choose a folder, iPhone backups stay inside the app, on that phone, and are lost with it. Choose an iCloud Drive folder under Settings › Backups › Destination.</p>
+    <details id="iphone-local"><summary>Where are backups saved by default on iPhone, and when does "Local folder only" appear?</summary><div>
+      <p>When you are signed in to iCloud on iPhone or iPad, backups default to the app's <strong>iCloud Drive</strong> folder automatically. "Local folder only" only appears if iCloud Drive is unavailable or turned off for the app, or if a local folder was picked. To sync backups between iPhone and Mac, choose the same iCloud Drive folder under Settings › Backups › Destination on both devices.</p>
     </div></details>
     <details id="new-phone"><summary>How do I move to a new phone?</summary><div>
       <ol>

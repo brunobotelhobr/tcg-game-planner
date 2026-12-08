@@ -91,7 +91,7 @@
       <p>Do <a href="https://scryfall.com">Scryfall</a>: nomes, custos de mana, tipos e textos, edições, imagens, regras (rulings) e validade em formatos. O Scryfall não é afiliado ao aplicativo.</p>
     </div></details>
     <details id="prices"><summary>De onde vêm os preços e em qual moeda estão?</summary><div>
-      <p>Vêm do Scryfall, em dólares americanos (USD). Os preços em dólar do Scryfall são preços de mercado do TCGplayer (loja dos EUA), portanto refletem o mercado norte-americano. Os botões de lojas em cada carta (LigaMagic, CardTrader, Card Kingdom, Star City Games) permitem consultar os preços praticados em cada loja; escolha quais lojas exibir em Configurações › Lojas de Cartas.</p>
+      <p>Vêm do Scryfall, originalmente em dólares americanos (preços de mercado do TCGplayer). Você também pode configurar outra moeda e taxa de conversão nas Configurações, além de definir preços de venda customizados na lista de Trocas. Os botões de lojas em cada carta (LigaMagic, CardTrader, Card Kingdom, Star City Games) permitem consultar os preços praticados em cada loja; escolha quais lojas exibir em Configurações › Lojas de Cartas.</p>
     </div></details>
     <details id="price-updates"><summary>Com que frequência os preços são atualizados?</summary><div>
       <p>O Scryfall atualiza seus preços cerca de uma vez por dia. O aplicativo baixa os novos valores quando você toca em Atualizar e automaticamente uma vez por dia ao abrir o app.</p>
@@ -118,11 +118,12 @@
 
   <section class="faq-group" id="collection">
     <h2>Coleção</h2>
-    <details id="lists"><summary>Qual a diferença entre Coleção, A Caminho, Desejadas e Arquivo?</summary><div>
+    <details id="lists"><summary>Qual a diferença entre Coleção, A Caminho, Desejadas, Trocas e Arquivo?</summary><div>
       <ul>
         <li><strong>Coleção</strong>: cópias que você tem em mãos e proxies.</li>
         <li><strong>A Caminho</strong>: cópias compradas que ainda estão em trânsito.</li>
         <li><strong>Desejadas</strong>: cópias que você quer adquirir, somadas às cópias que faltam para seus decks.</li>
+        <li><strong>Trocas (Trade)</strong>: cópias separadas para troca ou venda, com preço de venda customizado opcional. Os decks nunca reservam cópias dessa lista.</li>
         <li><strong>Arquivo</strong>: cópias que você possui, mas guarda fora de uso. Os decks nunca reservam cópias do arquivo.</li>
       </ul>
     </div></details>
@@ -133,7 +134,7 @@
       <p>Porque cada combinação de edição, acabamento, estado de conservação e idioma forma uma linha separada. Quatro cópias de Revised e quatro de Quarta Edição são itens físicos diferentes, com valores diferentes.</p>
     </div></details>
     <details id="value"><summary>Como é calculado o valor total da coleção?</summary><div>
-      <p>O resumo soma os itens da lista em dólares americanos (USD), usando o preço da edição e do acabamento de cada linha.</p>
+      <p>O resumo soma os itens da lista a partir do preço de cada edição e acabamento no Scryfall (ou do preço customizado na aba Trocas), convertendo para a moeda configurada nas Configurações.</p>
     </div></details>
     <details id="extras"><summary>Posso registrar cartas foil, assinadas, alteradas ou graduadas?</summary><div>
       <p>Sim para foil ou normal, estado (M, NM, SP, MP, HP, D), idioma, assinada e alterada (inclusive com foto própria da carta). Cartas graduadas em cápsulas (PSA, BGS, CGC) não têm campo específico.</p>
@@ -173,11 +174,11 @@
     <details id="placement"><summary>Por que meu relatório mostra "Maior Sequência de Vitórias" em vez da minha colocação?</summary><div>
       <p>Preencha tanto o número de <strong>Jogadores</strong> quanto a <strong>Colocação Final</strong> ao editar o torneio. Assim o relatório passará a exibir sua classificação, como "5º de 18".</p>
     </div></details>
-    <details id="by-opponent"><summary>Por que um oponente não aparece em Análises › Por Oponente?</summary><div>
-      <p>Apenas rodadas em que o nome do oponente foi preenchido entram nessa estatística. Basta editar a rodada e adicionar o nome.</p>
+    <details id="by-opponent"><summary>Como os oponentes são agrupados em Análises › Por Oponente?</summary><div>
+      <p>Oponentes nomeados são agrupados pelo nome (sem diferenciar maiúsculas e minúsculas), enquanto rodadas sem nome preenchido aparecem em Desconhecido e byes aparecem em Bye — assim sua taxa de vitória geral permanece igual em todas as abas.</p>
     </div></details>
     <details id="byes"><summary>Como os byes são contabilizados?</summary><div>
-      <p>Um bye é registrado como vitória por 2–0 e entra na pontuação e na taxa de vitória geral do torneio, mas fica de fora das estatísticas por matchup e por oponente, já que não houve adversário.</p>
+      <p>Um bye é registrado como vitória por 2–0 e entra na pontuação e na taxa de vitória geral do torneio, além do grupo Bye em Análises › Por Oponente (sem afetar as matchups por arquétipo do formato).</p>
     </div></details>
     <details id="report"><summary>Posso compartilhar um relatório do torneio?</summary><div>
       <p>Sim, tanto como imagens na proporção de tela do celular (perfeitas para WhatsApp e Instagram) quanto em PDF, escolhendo quais seções deseja exibir.</p>
@@ -195,8 +196,8 @@
     <details id="sync"><summary>Ele sincroniza automaticamente entre meu iPhone, iPad e Mac?</summary><div>
       <p>Não em tempo real. Cada dispositivo salva um backup diário em uma pasta. Se você escolher a mesma pasta do iCloud Drive em todos os seus aparelhos, o aplicativo avisará quando encontrar um backup mais recente feito em outro dispositivo e oferecerá restaurá-lo, substituindo os dados locais.</p>
     </div></details>
-    <details id="iphone-local"><summary>Por que aparece "Apenas pasta local" nas Configurações do meu iPhone?</summary><div>
-      <p>Enquanto você não seleciona uma pasta externa, os backups do iPhone ficam guardados apenas dentro do próprio aplicativo e serão perdidos se o aparelho for perdido ou formatado. Escolha uma pasta do iCloud Drive em Configurações › Backups › Destino.</p>
+    <details id="iphone-local"><summary>Onde os backups são salvos por padrão no iPhone e quando aparece "Apenas pasta local"?</summary><div>
+      <p>Quando você está conectado ao iCloud no iPhone ou iPad, o padrão já é salvar na pasta do aplicativo no <strong>iCloud Drive</strong> automaticamente. "Apenas pasta local" só aparece se o iCloud Drive estiver indisponível ou desativado para o app, ou se uma pasta local tiver sido escolhida. Para sincronizar backups entre iPhone e Mac, selecione a mesma pasta no iCloud Drive em Configurações › Backups › Destino nos dois aparelhos.</p>
     </div></details>
     <details id="new-phone"><summary>Como transfiro tudo para um celular novo?</summary><div>
       <ol>

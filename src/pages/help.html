@@ -54,19 +54,20 @@ nav: help
 
       <section id="collection">
         <h2>Collection</h2>
-        <p>The Collection tab has four lists:</p>
+        <p>The Collection tab has five lists:</p>
         <div class="table-wrap"><table>
           <tr><th>List</th><th>What it holds</th></tr>
           <tr><td>Collection</td><td>The copies you have in hand, and your proxies.</td></tr>
           <tr><td>On the Way</td><td>Copies you bought that have not arrived.</td></tr>
           <tr><td>Want</td><td>Copies you are looking for, plus the copies your decks still need. Turn on <strong>Always Proxy as Want</strong> in Settings › Collection to automatically count every proxy copy as wanted too.</td></tr>
+          <tr><td>Trade</td><td>Copies set aside for trading or selling, with optional custom sell prices. Decks never reserve copies in Trade.</td></tr>
           <tr><td>Archive</td><td>Copies you own but keep out of play. Decks never take archived copies.</td></tr>
         </table></div>
 
         <h3>Adding a card</h3>
         <ol>
           <li>Tap <strong>+</strong> and type the card's name. Portuguese names work too; the card is saved under its official English name.</li>
-          <li>Set how many you have, have on the way, want, play as proxies or keep in the archive.</li>
+          <li>Set how many you have, have on the way, want, play as proxies, set aside for trade, or keep in the archive.</li>
           <li>Choose the condition (M, NM, SP, MP, HP, D), language and finish, and mark it as signed or altered.</li>
           <li>Pick the edition from every printing Scryfall knows. "Owned Only" shows the editions you already have.</li>
         </ol>
@@ -79,7 +80,7 @@ nav: help
         <p>Search by name, then use the filter button beside the search field to filter by deck, show only cards in decks, missing ones or cards without an edition, change the sort, or open the advanced filters (colors, mana value, type and subtype, set, artist, rules text, format, condition, language, foil, signed, altered, Reserved List and tags). The toolbar switches between a list and a grid of card art.</p>
 
         <h3>Value</h3>
-        <p>The overview card totals the list in US dollars at each stack's own edition and finish. A price shown as <strong>~$</strong> is an estimate: there is no price for that exact finish, so the closest one is used. A card with no price counts as zero.</p>
+        <p>The overview card totals the list at each stack's own edition and finish, starting from Scryfall US dollar prices and converting to the currency you pick in Settings (with optional custom sell prices on the Trade list). A price shown as <strong>~</strong> before the currency is an estimate: there is no price for that exact finish, so the closest one is used. A card with no price counts as zero.</p>
 
         <h3>Exporting</h3>
         <p>The share button on each list's overview card offers:</p>
@@ -94,7 +95,7 @@ nav: help
         <h2>Decks</h2>
         <p>Create a deck from the Decks tab and give it a name, format and featured card. Add cards one by one, or use <strong>Import List</strong> in the deck's menu to paste a list in the usual format, one card per line, such as <code>4 Lightning Bolt</code>. <strong>Export List</strong> copies it back out the same way.</p>
         <p>Cards are grouped into creatures, sorceries and instants, enchantments, artifacts, others, lands, sideboard and maybeboard. The maybeboard holds cards you are considering: it never counts toward the deck's size, price or completeness.</p>
-        <p>The view menu switches between a <strong>List</strong>, a <strong>List With Card Art</strong> and <strong>Card Stacks</strong>, where each section fans out as real cards.</p>
+        <p>The view menu switches between a <strong>List</strong>, a <strong>List With Card Art</strong> and <strong>Card Stacks</strong>, where each section fans out as real cards. Inside a card's details, use the arrows beside the image to step to the previous or next card with automatic save.</p>
 
         <h3>How decks use your collection</h3>
         <p>A deck reserves copies from your collection: first the copies in hand, then proxies, then copies on the way. A copy reserved by one deck is not free for another, so the app can tell you exactly what you would have to move between decks.</p>
@@ -102,6 +103,7 @@ nav: help
           <li><strong>Missing</strong> means no free copy covers that slot.</li>
           <li><strong>In Decks</strong> on the Collection tab counts the copies decks are holding.</li>
           <li>Picking a specific stack for a card ties the slot to that stack, for example a particular foil.</li>
+          <li>Tap <strong>Manage in Collection</strong> from any deck card (or <strong>Open Deck</strong> from a Collection card's deck allocation) to adjust stocks and reservations directly.</li>
           <li>Archiving a deck releases everything it reserved. Deleting it does too.</li>
         </ul>
 
@@ -111,8 +113,8 @@ nav: help
 
       <section id="sideboard">
         <h2>Sideboard plans</h2>
-        <p>Open a deck and choose <strong>Sideboard Plans</strong>. Pick an opponent archetype, then the cards that come in and go out on the play and on the draw, with a note on the matchup. The plan warns when the ins and outs do not balance.</p>
-        <p>The <strong>Sideboard Matrix</strong> shows every plan at once: a row per card, a column per archetype and play or draw. Tap a cell to change it. From there you can export the whole matrix as a spreadsheet (.xlsx), and from the plans list as a PDF sideboard guide.</p>
+        <p>Open a deck and choose <strong>Sideboard Plans</strong>. Pick an opponent archetype, then the cards that come in and go out on the play and on the draw (or keep them unified when they are the same), with a note on the matchup. The plan warns when the ins and outs do not balance.</p>
+        <p>The <strong>Sideboard Matrix</strong> shows every plan at once: a row per card, a column per archetype and play or draw. Tap a cell to change it. From there you can export the whole matrix as a spreadsheet (.xlsx), and from the plans list as a customizable PDF sideboard guide.</p>
       </section>
 
       <section id="metagame">
@@ -134,10 +136,10 @@ nav: help
       <section id="analytics">
         <h2>Analytics</h2>
         <ul>
-          <li><strong>By Deck</strong> — one of your decks: its win rate and record, and the matchup breakdown against every archetype of its format, including the ones you have never faced. Tap a matchup to see those rounds.</li>
-          <li><strong>By Opponent</strong> — everyone you have noted by name, with your win rate and record against each. Tap a name to see your latest rounds against them, and which of your decks you played. Only rounds with the opponent's name filled in count.</li>
+          <li><strong>By Deck</strong> — all decks by default or one specific deck: its win rate and record, and the matchup breakdown against every archetype of its format, including the ones you have never faced. Tap a matchup to see those rounds.</li>
+          <li><strong>By Opponent</strong> — everyone you have noted by name (plus unnamed opponents and byes, so overall win rates match across tabs), with your win rate and record against each. Tap a name to see your latest rounds against them, and which of your decks you played.</li>
         </ul>
-        <p>Both can be limited to a period (the last 30 or 90 days, this year or a custom range) and sorted by win rate or number of matches. Byes are left out of the matchup and opponent breakdowns.</p>
+        <p>Both remember your active filters, can be limited to a period (the last 30 or 90 days, this year or a custom range), and sorted by win rate or number of matches. You can also edit or add archetypes straight from matchup and tournament rows.</p>
       </section>
 
       <section id="life">
@@ -160,11 +162,11 @@ nav: help
       <section id="backups">
         <h2>Backups and new devices</h2>
         <p>Settings › Backups saves a copy of your data once a day (and, with <strong>Backup on change</strong>, again after you edit). It keeps one backup per day for the <strong>Retention Period</strong> you choose.</p>
-        <div class="callout warn">
-          <strong>On iPhone, choose an iCloud Drive folder.</strong>
-          <p>Until you pick a folder under <strong>Destination</strong>, iPhone backups stay inside the app on that phone, and the app says "Local folder only". On the Mac the default is iCloud Drive › Sideboard Planner.</p>
+        <div class="callout">
+          <strong>Default backup folders</strong>
+          <p>On iPhone and iPad, backups default to the app's <strong>iCloud Drive</strong> folder automatically when signed in to iCloud (falling back to a local folder if iCloud is disabled). On the Mac the default is iCloud Drive › Sideboard Planner. To share backups between iPhone and Mac, pick the same iCloud Drive folder under <strong>Destination</strong> on both devices.</p>
         </div>
-        <p>Pick the same iCloud Drive folder on each of your devices. With <strong>Prompt newer on launch</strong> on, the app offers to restore when it finds a newer backup made on another device. The app does not sync live: it restores a backup, which replaces the data on that device.</p>
+        <p>With <strong>Prompt newer on launch</strong> on, the app offers to restore when it finds a newer backup made on another device. The app does not sync live: it restores a backup, which replaces the data on that device.</p>
 
         <h3>By hand</h3>
         <p><strong>Export Backup</strong> saves a <code>.sqlite</code> file you can keep or send (AirDrop works). <strong>Import Backup</strong> restores one. Backups from older versions of the app open too.</p>
@@ -179,7 +181,7 @@ nav: help
       <section id="mac">
         <h2>On the Mac</h2>
         <ul>
-          <li><kbd>⌘</kbd> <kbd>N</kbd> creates a deck; <kbd>⌘</kbd> <kbd>1</kbd> to <kbd>⌘</kbd> <kbd>6</kbd> switch sections (also in the Go menu).</li>
+          <li><kbd>⌘</kbd> <kbd>N</kbd> creates a deck; <kbd>⌘</kbd> <kbd>1</kbd> to <kbd>⌘</kbd> <kbd>6</kbd> switch sections (also in the Go menu); <kbd>⌘</kbd> <kbd>[</kbd> and <kbd>⌘</kbd> <kbd>]</kbd> step to the previous or next card inside card details.</li>
           <li>Exports open the standard Save panel.</li>
           <li>Your data lives in <code>~/Library/Application Support/TCGGamePlanner</code>.</li>
         </ul>
